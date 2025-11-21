@@ -1,0 +1,58 @@
+## Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+## Environments
+.env
+.env.*
+*.env
+venv/
+.venv/
+env/
+
+## IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+## OS files
+.DS_Store
+Thumbs.db
+
+## Django
+db.sqlite3
+staticfiles/
+media/
+logs/
+tmp/
+
+## Data and large artifacts (prevent huge pushes)
+data/
+datasets/
+uploads/
+reports/
+notebooks/outputs/
+model/
+**/*.joblib
+**/*.pkl
+**/*.h5
+**/*.ckpt
+**/*.onnx
+**/*.pt
+**/*.bin
+
+# If you want to keep a few tiny sample CSVs for docs,
+# put them under data/samples or datasets/samples and allowlist:
+!data/samples/**
+!datasets/samples/**
+
+## Node (if ever used)
+node_modules/
+
+
